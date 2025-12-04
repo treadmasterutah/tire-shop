@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Big Joe's Tires | Best Prices & Fast Installation</title>
+  <meta name="description" content="Best tire prices in town • Same-day installation • Free mounting, balancing & alignment check.">
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;700;900&family=Open+Sans&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --red: #e63946;
+      --dark: #1d3557;
+      --light: #f1faee;
+      --gray: #457b9d;
+    }
+    * { margin:0; padding:0; box-sizing:border-box; }
+    body { font-family: 'Open Sans', sans-serif; line-height:1.6; color:#333; }
+    h1,h2,h3 { font-family: 'Montserrat', sans-serif; font-weight:900; }
+
+    /* Hero */
+    .hero {
+      height:100vh;
+      min-height:650px;
+      background: linear-gradient(rgba(0,0,0,0.65),rgba(0,0,0,0.65)),
+                  url('https://images.unsplash.com/photo-1600585154340-be6161a56a0c?ixlib=rb-4.0.3&auto=format&fit=crop&q=80') center/cover no-repeat;
+      color:white;
+      display:flex;
+      align-items:center;
+      text-align:center;
+      padding:2rem;
+    }
+    .hero h1 { font-size:4.5rem; margin-bottom:1rem; }
+    .hero p { font-size:1.4rem; max-width:800px; margin:0 auto 2rem; }
+    .btn {
+      display:inline-block;
+      padding:1.2rem 3rem;
+      margin:0.8rem;
+      font-size:1.3rem;
+      font-weight:bold;
+      text-decoration:none;
+      border-radius:50px;
+      transition:all 0.3s;
+    }
+    .btn-red { background:var(--red); color:white; }
+    .btn-red:hover { background:#c1121f; transform:scale(1.05); }
+    .btn-white { background:white; color:var(--dark); }
+    .btn-white:hover { background:#eee; }
+
+    /* Sections */
+    section { padding:5rem 1rem; text-align:center; }
+    .bg-light { background:#f8f9fa; }
+    .features { display:grid; grid-template-columns:repeat(auto-fit,minmax(250px,1fr)); gap:2rem; max-width:1200px; margin:3rem auto; }
+    .feature { padding:2rem; background:white; border-radius:15px; box-shadow:0 10px 30px rgba(0,0,0,0.1); }
+    .feature i { font-size:3rem; color:var(--red); margin-bottom:1rem; }
+
+    /* Contact Bar */
+    .contact-bar {
+      background:var(--dark);
+      color:white;
+      padding:2rem;
+      text-align:center;
+      font-size:1.5rem;
+    }
+    .contact-bar a { color:var(--red); text-decoration:none; font-weight:bold; }
+
+    /* Footer */
+    footer { background:#111; color:#888; padding:3rem 1rem; text-align:center; }
+
+    @media (max-width:768px) {
+      .hero h1 { font-size:3rem; }
+      .hero p { font-size:1.2rem; }
+    }
+  </style>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+</head>
+<body>
+
+  <!-- HERO -->
+  <header class="hero">
+    <div>
+      <h1>Big Joe's Tires</h1>
+      <p>We Beat Any Competitor's Price • Same-Day Installation • FREE Mounting & Balancing</p>
+      <a href="tel:+15551234567" class="btn btn-red"><i class="fas fa-phone"></i> Call (555) 123-4567</a>
+      <a href="#quote" class="btn btn-white">Get Instant Quote</a>
+    </div>
+  </header>
+
+  <!-- FEATURES -->
+  <section class="bg-light">
+    <h2 style="font-size:3rem;margin-bottom:2rem;color:var(--dark);">Why Choose Us?</h2>
+    <div class="features">
+      <div class="feature">
+        <i class="fas fa-dollar-sign"></i>
+        <h3>Lowest Prices Guaranteed</h3>
+        <p>We’ll beat any written quote by $10 per tire</p>
+      </div>
+      <div class="feature">
+        <i class="fas fa-clock"></i>
+        <h3>Same-Day Service</h3>
+        <p>Drive in today, drive out in under 2 hours</p>
+      </div>
+      <div class="feature">
+        <i class="fas fa-wrench"></i>
+        <h3>Free Lifetime Services</h3>
+        <p>Mounting, balancing, rotations & flat repairs</p>
+      </div>
+      <div class="feature">
+        <i class="fas fa-shield-alt"></i>
+        <h3>Road Hazard Warranty</h3>
+        <p>Full replacement coverage included</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- CALL TO ACTION BAR -->
+  <div class="contact-bar">
+    <p>Ready? Call us now → <a href="tel:+15551234567">(555) 123-4567</a> • Open 7 days • No appointment needed</p>
+  </div>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>© 2025 Big Joe's Tires • 123 Main Street, Your City • All Rights Reserved</p>
+    <p>Open Mon-Sat 8AM-6PM • Sunday 10AM-4PM</p>
+  </footer>
+
+</body>
+</html>
